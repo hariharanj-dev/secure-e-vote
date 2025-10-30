@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Sets a clean background for the entire application */
+body {
+  background-color: #f7f9fb; 
+}
+
